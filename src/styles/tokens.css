@@ -1,0 +1,92 @@
+:root {
+  /* Core Palette — Maritime Research Desk (Daylight) */
+  --bg-canvas: #f6f8fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eef2f6;
+  --bg-rail: #0f1e2e;
+  --bg-rail-hover: #193047;
+  --bg-rail-active: #145374;
+
+  /* Ink */
+  --ink-primary: #0f1e2e;
+  --ink-secondary: #4e6074;
+  --ink-muted: #6e7f91;
+  --ink-on-dark: #f2f6fa;
+  --ink-on-dark-muted: #9eb3c7;
+
+  /* Structural Borders */
+  --border-subtle: #dde3ea;
+  --border-strong: #c2cdd8;
+
+  /* Primary Action Accent */
+  --accent-primary: #145374;
+  --accent-primary-hover: #0e3d56;
+  --accent-soft: #e6f1f6;
+
+  /* Semantic Weather / Signal Colors (encode economic state only) */
+  --season-spring: #16794f;
+  --season-spring-bg: #e7f6ee;
+  --season-summer: #b45309;
+  --season-summer-bg: #fef3e2;
+  --season-autumn: #475569;
+  --season-autumn-bg: #edf1f5;
+  --season-winter: #1d4ed8;
+  --season-winter-bg: #eaf1fe;
+  --season-stagflation: #b91c1c;
+  --season-stagflation-bg: #fdecec;
+
+  /* Typography */
+  --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii & Spacing */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --rail-width: 248px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
